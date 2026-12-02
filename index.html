@@ -749,7 +749,7 @@ try {
 
     <section id="demos">
       <h2>Project demonstrations <span class="hstat">[Ongoing]</span></h2>
-      <p class="sec-note">Recorded walkthroughs of three systems. Each one is the demo that accompanies the paper named beside it. Nothing downloads until you press play.</p>
+      <p class="sec-note">Recorded walkthroughs of four systems. Each one is the demo that accompanies the paper named beside it. Nothing downloads until you press play.</p>
       <div class="demos">
 
         <article class="demo">
@@ -803,12 +803,29 @@ try {
           </div>
         </article>
 
+        <article class="demo">
+          <video controls controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback preload="none" poster="img/demo-netshield.jpg" playsinline
+                 aria-label="Demonstration of NetShield, certified safe speed for warehouse robots from 6G integrated sensing and communication">
+            <source src="videos/netshield-warehouse-isac.mp4" type="video/mp4">
+            <p>Your browser cannot play this video. Please try a current version of Chrome, Edge, Safari or Firefox.</p>
+          </video>
+          <div class="demo-meta">
+            <h3>NetShield: Certified Safe Speed for Warehouse Robots from 6G ISAC</h3>
+            <p>Base stations sensing from masts certify which hidden floor is free of people, so a warehouse robot keeps its speed there and slows only where nobody can vouch for the aisle. Simulation study replaying recorded runs.</p>
+            <div class="demo-facts">
+              <a class="venue paper-link" href="#pub-tro">IEEE T-RO, to be submitted</a>
+              <span>3 min 23 s</span>
+              <span>1080p</span>
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
 
     <section id="publications">
       <h2>Publications</h2>
-      <p class="sec-note">Peer-reviewed journal and conference work, with four journal manuscripts currently under review and one preprint.</p>
+      <p class="sec-note">Peer-reviewed journal and conference work, with four journal manuscripts currently under review, one to be submitted, and one preprint.</p>
       <div class="filters" role="group" aria-label="Filter publications by type">
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="journal" aria-pressed="false">Journal</button>
@@ -860,6 +877,10 @@ try {
         <li data-type="review"><div>
           <p class="pub-title">Semantic Cyclic Prefix: Transforming Guard Intervals into Intelligent Data Carriers for B5G OFDM Systems <span class="state review">under review</span></p>
           <p class="pub-meta">A. Islam and K. H. Chang. <em>IEEE Journal of Selected Topics in Signal Processing</em>, <span class="num">2026</span></p>
+        </div></li>
+        <li data-type="review" id="pub-tro"><div>
+          <p class="pub-title">NetShield: Certified Safe Speed for Warehouse Robots from 6G Integrated Sensing and Communication <span class="state review">to be submitted</span></p>
+          <p class="pub-meta">A. Islam and S. Kim. <em>IEEE Transactions on Robotics</em>, <span class="num">2026</span></p>
         </div></li>
         <li data-type="conference" id="pub-vtc"><div>
           <p class="pub-title">Empirical Communication Impairment Thresholds for Safe Cooperative Lane Changing: How Reliable Must V2X Be?</p>
