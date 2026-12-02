@@ -474,6 +474,7 @@ try {
   .pub-meta { margin: 0; font-size: 13.5px; color: var(--ink-dim); }
   .pub-meta em { font-style: italic; color: var(--ink); }
   .pub-meta .num { font-family: var(--mono); font-size: 12.5px; color: var(--ink-faint); }
+  .pub-meta a.pub-link { font-family: var(--mono); font-size: 12px; color: var(--lock); margin-left: 6px; text-underline-offset: 2px; }
   .state { display: inline-block; font-family: var(--mono); font-size: 10.5px; padding: 2px 7px; border: 1px solid; margin-left: 2px; vertical-align: 1px; }
   .state.review { color: var(--signal); border-color: color-mix(in srgb, var(--signal) 40%, transparent); }
   .state.accepted { color: var(--lock); border-color: color-mix(in srgb, var(--lock) 40%, transparent); }
@@ -795,7 +796,7 @@ try {
             <h3>How Reliable Must V2X Be for Safe Cooperative Lane Changing?</h3>
             <p>Empirical impairment thresholds for cooperative lane changes, mapping where latency, loss and range stop being survivable for the manoeuvre.</p>
             <div class="demo-facts">
-              <a class="venue paper-link" href="#pub-vtc">IEEE VTC2026-Fall, accepted</a>
+              <a class="venue paper-link" href="#pub-vtc">IEEE VTC2026-Fall</a>
               <span>1 min 54 s</span>
               <span>1080p</span>
             </div>
@@ -807,12 +808,13 @@ try {
 
     <section id="publications">
       <h2>Publications</h2>
-      <p class="sec-note">Peer-reviewed journal and conference work, with three journal manuscripts currently under review.</p>
+      <p class="sec-note">Peer-reviewed journal and conference work, with four journal manuscripts currently under review and one preprint.</p>
       <div class="filters" role="group" aria-label="Filter publications by type">
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="journal" aria-pressed="false">Journal</button>
         <button type="button" data-filter="conference" aria-pressed="false">Conference</button>
         <button type="button" data-filter="review" aria-pressed="false">Under review</button>
+        <button type="button" data-filter="preprint" aria-pressed="false">Preprint</button>
       </div>
       <ol class="biblio" id="biblio">
         <li data-type="journal"><div>
@@ -860,12 +862,16 @@ try {
           <p class="pub-meta">A. Islam and K. H. Chang. <em>IEEE Journal of Selected Topics in Signal Processing</em>, <span class="num">2026</span></p>
         </div></li>
         <li data-type="conference" id="pub-vtc"><div>
-          <p class="pub-title">Empirical Communication Impairment Thresholds for Safe Cooperative Lane Changing: How Reliable Must V2X Be? <span class="state accepted">accepted</span></p>
-          <p class="pub-meta">A. Islam, A. A. Badrudeen, M. Ali, S. Kim and I. Orikumhi. <em>IEEE 104th Vehicular Technology Conference (VTC2026-Fall)</em>, Boston, <span class="num">2026</span></p>
+          <p class="pub-title">Empirical Communication Impairment Thresholds for Safe Cooperative Lane Changing: How Reliable Must V2X Be?</p>
+          <p class="pub-meta">A. Islam, A. A. Badrudeen, M. Ali, I. Orikumhi and S. Kim. <em>2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)</em>, Boston, MA, USA, <span class="num">pp. 1–5, 2026</span> <a class="pub-link" href="https://ieeexplore.ieee.org/document/11758432" target="_blank" rel="noopener">IEEE Xplore</a> <a class="pub-link" href="https://doi.org/10.1109/VTC2026-Fall68024.2026.11758432" target="_blank" rel="noopener">DOI</a></p>
         </div></li>
-        <li data-type="conference"><div>
+        <li data-type="conference" id="pub-apwcs"><div>
           <p class="pub-title">Doppler-Induced Orthogonality Loss in Semantic-ISAC: Provable Gap, Digital-Twin Validation, and the Missing O-RAN Observable</p>
-          <p class="pub-meta">A. Islam et al. <em>IEEE Asia-Pacific Wireless Communications Symposium</em>, Seoul, <span class="num">2026</span></p>
+          <p class="pub-meta">A. Islam, A. A. Badrudeen, M. Ali and S. Kim. <em>2026 IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS)</em>, Seoul, Korea, <span class="num">pp. 200–204, 2026</span> <a class="pub-link" href="https://ieeexplore.ieee.org/document/11742933" target="_blank" rel="noopener">IEEE Xplore</a> <a class="pub-link" href="https://doi.org/10.1109/APWCS71511.2026.11742933" target="_blank" rel="noopener">DOI</a></p>
+        </div></li>
+        <li data-type="preprint" id="pub-aynaz"><div>
+          <p class="pub-title">Aynaz: Offline, Document-Grounded Explanations of Words and Figures with Small Local Language Models <span class="state review">preprint</span></p>
+          <p class="pub-meta">A. Islam. <em>arXiv preprint arXiv:2611.36934 [cs.AI]</em>, <span class="num">November 2026</span> <a class="pub-link" href="https://arxiv.org/abs/2611.36934" target="_blank" rel="noopener">arXiv</a> <a class="pub-link" href="https://azharul-islam007.github.io/aynaz/" target="_blank" rel="noopener">Software</a></p>
         </div></li>
         <li data-type="conference"><div>
           <p class="pub-title">AI-Based Adaptive Beamforming for Wireless Networks: Mitigating NLOS and 3D Beamforming Challenges for Enhanced Coverage</p>
