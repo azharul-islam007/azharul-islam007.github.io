@@ -19,7 +19,7 @@ try {
 <meta property="og:url" content="https://azharul-islam007.github.io/">
 <link rel="canonical" href="https://azharul-islam007.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2305101C'/%3E%3Cg fill='%23F6A93B'%3E%3Ccircle cx='9' cy='9' r='2'/%3E%3Ccircle cx='23' cy='9' r='2'/%3E%3Ccircle cx='9' cy='23' r='2'/%3E%3Ccircle cx='23' cy='23' r='2'/%3E%3C/g%3E%3Cg fill='%2345D0C0'%3E%3Ccircle cx='16' cy='16' r='2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307061A'/%3E%3Cg fill='%23FFA94D'%3E%3Ccircle cx='9' cy='9' r='2'/%3E%3Ccircle cx='23' cy='9' r='2'/%3E%3Ccircle cx='9' cy='23' r='2'/%3E%3Ccircle cx='23' cy='23' r='2'/%3E%3C/g%3E%3Cg fill='%23B79CFF'%3E%3Ccircle cx='16' cy='16' r='2'/%3E%3C/g%3E%3C/svg%3E">
 <style>
   /* baseline reset (the artifact host normally supplies this) */
   :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); color-scheme: light dark; }
@@ -74,13 +74,13 @@ try {
   .hero h1, .hero .role { color: #F3F8FC; }
   .hero .affil, .hero .lede { color: #C3D3E0; }
   .hero .lede strong { color: #FFFFFF; }
-  .hero .contacts a { background: rgba(10,26,43,.72); backdrop-filter: blur(6px); border-color: rgba(190,214,232,.34); color: #DCE8F2; }
-  .hero .contacts a:hover { background: rgba(13,34,53,.92); border-color: var(--signal); color: #fff; }
+  .hero .contacts a { background: rgba(18,14,48,.72); backdrop-filter: blur(6px); border-color: rgba(204,198,240,.34); color: #DCE8F2; }
+  .hero .contacts a:hover { background: rgba(26,20,64,.92); border-color: var(--signal); color: #fff; }
   .hero .shotinfo .cap { color: #C9D8E4; }
-  .hero .arrow, .hero .zoom { background: rgba(5,16,28,.68); border-color: rgba(190,214,232,.3); color: #E9F1F8; }
-  .hero .pip { background: rgba(190,214,232,.32); }
-  .cue { color: rgba(214,228,239,.8); }
-  .cue i { background: linear-gradient(rgba(214,228,239,.8), transparent); }
+  .hero .arrow, .hero .zoom { background: rgba(9,7,30,.68); border-color: rgba(204,198,240,.3); color: #E9F1F8; }
+  .hero .pip { background: rgba(204,198,240,.32); }
+  .cue { color: rgba(222,218,246,.8); }
+  .cue i { background: linear-gradient(rgba(222,218,246,.8), transparent); }
 
   /* lift cards off a light ground */
   .themes, .projects, .stage { box-shadow: var(--shadow); }
@@ -130,21 +130,22 @@ try {
 <style>
   :root {
     /* light is the default; dark is redefined below */
-    --ground: #F7F9FB;
+    --ground: #F6F5FC;
     --panel: #FFFFFF;
-    --panel-2: #EDF3F8;
-    --line: #CBD9E4;
-    --line-soft: #E2EAF1;
-    --ink: #0D1A26;
-    --ink-dim: #41586C;
-    --ink-faint: #6B8296;
-    --signal: #B5690A;
-    --lock: #0C7A70;
+    --panel-2: #EEEBFA;
+    --line: #D3CEEA;
+    --line-soft: #E6E2F4;
+    --ink: #14112E;
+    --ink-dim: #4A4570;
+    --ink-faint: #6F6A94;
+    --signal: #B24A00;
+    --lock: #5B34D6;
     --on-accent: #FFFFFF;
-    --shadow: 0 1px 2px rgba(13,26,38,.05), 0 8px 24px rgba(13,26,38,.07);
-    --canvas-grid: rgba(150,175,196,.55);
-    --canvas-bound: rgba(186,205,219,.75);
-    --canvas-axis: rgba(95,120,142,.5);
+    --shadow: 0 1px 2px rgba(20,17,46,.06), 0 18px 40px -18px rgba(52,34,140,.28);
+    --canvas-grid: rgba(170,160,214,.5);
+    --canvas-bound: rgba(196,188,232,.75);
+    --canvas-axis: rgba(110,100,160,.5);
+    --field-alpha: .5;
     --sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
     --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
     --col: 1120px;
@@ -155,40 +156,42 @@ try {
   /* dark: follows the system unless the viewer has explicitly chosen light */
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --ground: #05101C;
-      --panel: #0A1A2B;
-      --panel-2: #0D2235;
-      --line: #16314A;
-      --line-soft: #102537;
-      --ink: #E2EDF6;
-      --ink-dim: #9DB2C6;
-      --ink-faint: #627B91;
-      --signal: #F6A93B;
-      --lock: #45D0C0;
-      --on-accent: #06121F;
-      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.45);
-      --canvas-grid: rgba(22,49,74,.85);
-      --canvas-bound: rgba(16,37,55,.9);
-      --canvas-axis: rgba(98,123,145,.45);
+      --ground: #07061A;
+      --panel: #100E2B;
+      --panel-2: #17143A;
+      --line: #2C2760;
+      --line-soft: #1D1A44;
+      --ink: #ECEAFB;
+      --ink-dim: #AEA9D8;
+      --ink-faint: #7A75A8;
+      --signal: #FFA94D;
+      --lock: #B79CFF;
+      --on-accent: #0B0920;
+      --shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 2px 6px rgba(0,0,0,.35), 0 22px 46px -20px rgba(0,0,0,.75);
+      --canvas-grid: rgba(44,39,96,.85);
+      --canvas-bound: rgba(29,26,68,.9);
+      --canvas-axis: rgba(122,117,168,.45);
+      --field-alpha: .62;
     }
   }
   /* and again for the explicit toggle, so it wins in both directions */
   :root[data-theme="dark"] {
-    --ground: #05101C;
-    --panel: #0A1A2B;
-    --panel-2: #0D2235;
-    --line: #16314A;
-    --line-soft: #102537;
-    --ink: #E2EDF6;
-    --ink-dim: #9DB2C6;
-    --ink-faint: #627B91;
-    --signal: #F6A93B;
-    --lock: #45D0C0;
-    --on-accent: #06121F;
-    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.45);
-    --canvas-grid: rgba(22,49,74,.85);
-    --canvas-bound: rgba(16,37,55,.9);
-    --canvas-axis: rgba(98,123,145,.45);
+    --ground: #07061A;
+    --panel: #100E2B;
+    --panel-2: #17143A;
+    --line: #2C2760;
+    --line-soft: #1D1A44;
+    --ink: #ECEAFB;
+    --ink-dim: #AEA9D8;
+    --ink-faint: #7A75A8;
+    --signal: #FFA94D;
+    --lock: #B79CFF;
+    --on-accent: #0B0920;
+    --shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 2px 6px rgba(0,0,0,.35), 0 22px 46px -20px rgba(0,0,0,.75);
+    --canvas-grid: rgba(44,39,96,.85);
+    --canvas-bound: rgba(29,26,68,.9);
+    --canvas-axis: rgba(122,117,168,.45);
+    --field-alpha: .62;
   }
 
   * { box-sizing: border-box; }
@@ -261,7 +264,7 @@ try {
     border-bottom: 1px solid var(--line);
   }
 
-  .bg { position: absolute; inset: 0; z-index: 0; background: #03090F; }
+  .bg { position: absolute; inset: 0; z-index: 0; background: #060514; }
   .bgslide {
     position: absolute; inset: 0;
     opacity: 0; visibility: hidden;
@@ -282,12 +285,12 @@ try {
   .veil {
     position: absolute; inset: 0; z-index: 1; pointer-events: none;
     background:
-      linear-gradient(100deg, rgba(5,16,28,.95) 0%, rgba(5,16,28,.84) 20%, rgba(5,16,28,.44) 44%, rgba(5,16,28,.20) 72%, rgba(5,16,28,.30) 100%),
-      linear-gradient(to top, rgba(3,9,15,.92) 0%, rgba(3,9,15,.28) 32%, transparent 58%);
+      linear-gradient(100deg, rgba(9,7,30,.95) 0%, rgba(9,7,30,.84) 20%, rgba(9,7,30,.44) 44%, rgba(9,7,30,.20) 72%, rgba(9,7,30,.30) 100%),
+      linear-gradient(to top, rgba(6,5,20,.92) 0%, rgba(6,5,20,.28) 32%, transparent 58%);
   }
   .grain {
     position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: .5;
-    background-image: repeating-linear-gradient(0deg, rgba(69,208,192,.05) 0 1px, transparent 1px 3px);
+    background-image: repeating-linear-gradient(0deg, rgba(183,156,255,.05) 0 1px, transparent 1px 3px);
     mix-blend-mode: screen;
   }
 
@@ -309,7 +312,7 @@ try {
     font-size: clamp(2.5rem, 5.6vw, 4.3rem);
     line-height: 0.96; letter-spacing: -0.04em; font-weight: 700;
     margin: 0 0 16px; text-wrap: balance;
-    text-shadow: 0 2px 26px rgba(3,9,15,.75);
+    text-shadow: 0 2px 26px rgba(6,5,20,.75);
   }
   .role { font-size: clamp(1rem, 2.1vw, 1.2rem); margin: 0 0 5px; font-weight: 500; }
   .affil { color: var(--ink-dim); margin: 0 0 20px; font-size: 15px; max-width: 42ch; }
@@ -344,15 +347,15 @@ try {
   .shotctl { display: flex; align-items: center; gap: 8px; }
   .arrow {
     width: 36px; height: 34px; display: grid; place-items: center;
-    background: rgba(5,16,28,.7); border: 1px solid var(--line);
+    background: rgba(9,7,30,.7); border: 1px solid var(--line);
     color: var(--ink); cursor: pointer;
     transition: background .22s var(--ease), border-color .22s var(--ease);
   }
-  .arrow:hover { background: rgba(13,34,53,.95); border-color: var(--signal); }
+  .arrow:hover { background: rgba(26,20,64,.95); border-color: var(--signal); }
   .arrow svg { width: 14px; height: 14px; }
   .zoom {
     font: inherit; font-size: 12px; font-family: var(--mono);
-    background: rgba(5,16,28,.7); border: 1px solid var(--line);
+    background: rgba(9,7,30,.7); border: 1px solid var(--line);
     color: var(--ink-dim); padding: 8px 12px; cursor: pointer;
     transition: all .22s var(--ease);
   }
@@ -399,7 +402,7 @@ try {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
     gap: clamp(26px, 4vw, 48px); align-items: start; margin-bottom: 34px;
   }
-  .scope { border: 1px solid var(--line); background: radial-gradient(ellipse at 50% 42%, rgba(69,208,192,.07), transparent 62%), var(--panel); padding: 14px; margin: 0; }
+  .scope { border: 1px solid var(--line); background: radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--lock) 9%, transparent), transparent 62%), var(--panel); padding: 14px; margin: 0; }
   .scope-head {
     display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     font-family: var(--mono); font-size: 11.5px; color: var(--ink-faint);
@@ -425,7 +428,7 @@ try {
   /* ---------- lightbox ---------- */
   #lightbox {
     position: fixed; inset: 0; z-index: 90;
-    background: rgba(2, 7, 12, .96);
+    background: rgba(5, 4, 16, .96);
     display: grid; place-items: center; padding: 20px;
     opacity: 0; pointer-events: none;
     transition: opacity .3s var(--ease);
@@ -518,7 +521,7 @@ try {
 
   .grant {
     border: 1px solid color-mix(in srgb, var(--signal) 32%, var(--line));
-    background: linear-gradient(180deg, rgba(246,169,59,.06), transparent);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--signal) 8%, transparent), transparent);
     padding: clamp(20px, 3vw, 26px); margin-bottom: 26px;
   }
   .grant h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
@@ -538,8 +541,8 @@ try {
     .shotinfo { justify-items: start; text-align: left; max-width: none; }
     .veil {
       background:
-        linear-gradient(to top, rgba(3,9,15,.97) 0%, rgba(3,9,15,.86) 46%, rgba(5,16,28,.6) 100%),
-        linear-gradient(rgba(5,16,28,.45), rgba(5,16,28,.45));
+        linear-gradient(to top, rgba(6,5,20,.97) 0%, rgba(6,5,20,.86) 46%, rgba(9,7,30,.6) 100%),
+        linear-gradient(rgba(9,7,30,.45), rgba(9,7,30,.45));
     }
   }
   @media (max-width: 860px) {
@@ -566,22 +569,79 @@ try {
   }
   .demo video {
     width: 100%; height: auto; display: block;
-    aspect-ratio: 16 / 9; background: #03090F;
+    aspect-ratio: 16 / 9; background: #060514;
     border: 1px solid var(--line);
   }
   .demo-meta h3 { margin: 0 0 8px; font-size: 16.5px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
   .demo-meta p { margin: 0 0 14px; color: var(--ink-dim); font-size: 14.5px; max-width: 52ch; }
   .demo-facts { display: flex; flex-wrap: wrap; gap: 8px; }
-  .demo-facts span {
+  .demo-facts :is(span, a) {
     font-family: var(--mono); font-size: 11px; padding: 4px 9px;
     border: 1px solid var(--line-soft); color: var(--ink-faint);
   }
   .demo-facts .venue { color: var(--lock); border-color: color-mix(in srgb, var(--lock) 32%, transparent); }
   @media (max-width: 860px) { .demo { grid-template-columns: 1fr; } }
+
+  /* ================= depth: field (far) -> glass (mid) -> text (near) ================= */
+  :root { --r-slab: 16px; --r-card: 14px; --r-ctl: 8px; --glass: color-mix(in srgb, var(--panel) 86%, transparent); }
+  html { background: var(--ground); }
+  body { background: transparent; }
+  #field {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    width: 100vw; height: 100vh; max-width: none; aspect-ratio: auto;
+    opacity: var(--field-alpha);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 30%);
+            mask-image: linear-gradient(to bottom, transparent 0%, #000 30%);
+  }
+
+  /* slabs: one frosted plate per list */
+  .figures, .projects, ol.biblio, .ip, .timeline, .awards {
+    background: var(--glass); border: 1px solid var(--line-soft); border-radius: var(--r-slab);
+    box-shadow: var(--shadow); padding: 4px clamp(16px, 2.6vw, 28px);
+  }
+  .figures { margin-top: 30px; padding-block: 24px; border-bottom: 1px solid var(--line-soft); }
+  :is(.projects, ol.biblio, .ip, .timeline, .awards) > li:first-child { border-top: 0; }
+  .projects { gap: 0; }
+  .projects li { background: transparent; border-top: 1px solid var(--line-soft); border-radius: var(--r-ctl); margin-inline: -10px; padding-inline: 10px; }
+  .projects li:hover, ol.biblio li:hover { background: color-mix(in srgb, var(--panel-2) 70%, transparent); }
+  ol.biblio li { border-radius: var(--r-ctl); }
+
+  /* cards: the objects that float and tilt */
+  .themes { gap: 14px; background: none; border: 0; box-shadow: none; }
+  .theme, .grant, .scope, .demo {
+    border: 1px solid var(--line-soft); border-radius: var(--r-card); box-shadow: var(--shadow);
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(9px) saturate(1.25); backdrop-filter: blur(9px) saturate(1.25);
+  }
+  .theme:hover { background: var(--glass); border-color: color-mix(in srgb, var(--lock) 35%, var(--line-soft)); }
+  .theme::before { border-radius: var(--r-card) 0 0 var(--r-card); }
+  .grant { border-color: color-mix(in srgb, var(--signal) 32%, var(--line)); background: linear-gradient(180deg, color-mix(in srgb, var(--signal) 8%, transparent), transparent), var(--glass); }
+  .demo { padding: clamp(12px, 1.6vw, 16px); }
+  .demo video { border-radius: calc(var(--r-card) - 5px); border-color: var(--line-soft); }
+
+  .tilt { position: relative; transform-style: preserve-3d; }
+  .tilt::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--lock) 15%, transparent), transparent 62%);
+    opacity: 0; transition: opacity .3s var(--ease);
+  }
+  .tilt.hot::after { opacity: 1; }
+
+  /* controls and chips get softer corners, by rank */
+  .tgl, .filters button, .contacts a, .arrow, .zoom, #lightbox .close, .awards .cert { border-radius: var(--r-ctl); }
+  .awards .cert img { border-radius: calc(var(--r-ctl) - 1px); }
+  .demo-facts :is(span, a), .state { border-radius: 6px; }
+  .filters button[aria-pressed="true"] { box-shadow: 0 6px 18px -8px var(--signal); }
+
+  /* reveal in depth: content swings up out of the field */
+  .rv { opacity: 0; transform: perspective(1100px) translate3d(0, 26px, -40px) rotateX(8deg); transform-origin: 50% 0; }
+  .rv.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .rv, .rv.in { opacity: 1 !important; transform: none !important; } }
 </style>
 
 </head>
 <body>
+<canvas id="field" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="masthead">
@@ -1374,7 +1434,7 @@ try {
     ctx.clearRect(0, 0, W, H);
     grid();
     var r = Math.max(1.5, W / 230);
-    var cr = mix(246, 69, lockT), cg = mix(169, 208, lockT), cb = mix(59, 192, lockT);
+    var cr = mix(244, 150, lockT), cg = mix(146, 112, lockT), cb = mix(52, 246, lockT);
     var fill = 'rgba(' + cr + ',' + cg + ',' + cb + ',0.72)';
     var glow = 'rgba(' + cr + ',' + cg + ',' + cb + ',0.14)';
     for (var k = 0; k < pts.length; k++) {
@@ -1426,6 +1486,110 @@ try {
   });
   window.__repaintScope = function () { if (reduce) { draw(END, 1, 0); } };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(startScope); else startScope();
+})();
+</script>
+<script>
+/* ---------------- depth field: two emitters interfering, seen as a point cloud ----------------
+   time drives the waves, scroll pitches the camera, the pointer steers the emitters. */
+(function () {
+  var cv = document.getElementById('field');
+  if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var root = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var STOPS = [[13,8,135],[84,2,163],[139,10,165],[185,50,137],[219,92,104],[244,136,73],[254,188,43],[240,249,33]];
+  var NB = 24, palDark = [], palLight = [];
+  function plasma(t) {
+    var x = t * (STOPS.length - 1), k = Math.min(Math.floor(x), STOPS.length - 2), f = x - k, a = STOPS[k], b = STOPS[k + 1];
+    return 'rgb(' + Math.round(a[0] + (b[0] - a[0]) * f) + ',' + Math.round(a[1] + (b[1] - a[1]) * f) + ',' + Math.round(a[2] + (b[2] - a[2]) * f) + ')';
+  }
+  for (var i = 0; i < NB; i++) { palDark.push(plasma(0.3 + 0.7 * i / (NB - 1))); palLight.push(plasma(0.72 * i / (NB - 1))); }  // light ground: drop the pale yellow end
+
+  var W, H, cols, rows, px = 0, tx = 0, scrollF = 0, last = 0;
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function size() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var small = W < 700;
+    cols = small ? 56 : 104; rows = small ? 34 : 58;
+  }
+  function onScroll() {
+    var max = document.documentElement.scrollHeight - H;
+    scrollF = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+  }
+  function draw(ms) {
+    var t = ms * 0.001;
+    ctx.clearRect(0, 0, W, H);
+    px += (tx - px) * 0.06;
+    var pal = isDark() ? palDark : palLight;
+    var pitch = 0.36 + scrollF * 0.34, cp = Math.cos(pitch), sp = Math.sin(pitch);
+    var camH = 1.25, f = Math.min(W, H) * 1.05, cx = W / 2, cy = H * 0.42;
+    var s1 = -0.75 + px * 0.6, s2 = 0.75 + px * 0.6, sz = 3.4;
+    var bk = []; for (var b = 0; b < NB; b++) bk.push([]);
+    for (var r = 0; r < rows; r++) {
+      var z = 0.6 + r / (rows - 1) * 6.6, half = 1.2 + z * 0.9;
+      for (var c = 0; c < cols; c++) {
+        var x = (c / (cols - 1) * 2 - 1) * half;
+        var d1 = Math.sqrt((x - s1) * (x - s1) + (z - sz) * (z - sz));
+        var d2 = Math.sqrt((x - s2) * (x - s2) + (z - sz) * (z - sz));
+        var h = Math.sin(d1 * 5.2 - t * 1.5) / (1 + d1 * 0.8) + Math.sin(d2 * 5.2 - t * 1.5 + 1.1) / (1 + d2 * 0.8);
+        var yy = h * 0.32 - camH;
+        var yc = yy * cp + z * sp, zc = z * cp - yy * sp;
+        if (zc < 0.25) continue;
+        var sx = cx + x / zc * f, sy = cy - yc / zc * f;
+        if (sx < -4 || sx > W + 4 || sy < -4 || sy > H + 4) continue;
+        var k = Math.max(0, Math.min(NB - 1, Math.floor((h + 1.1) / 2.2 * NB)));
+        bk[k].push(sx, sy, Math.max(0.8, (2.2 + h * 0.9) / zc));
+      }
+    }
+    for (b = 0; b < NB; b++) {
+      var a = bk[b]; if (!a.length) continue;
+      ctx.fillStyle = pal[b]; ctx.beginPath();
+      for (var j = 0; j < a.length; j += 3) ctx.rect(a[j] - a[j + 2] / 2, a[j + 1] - a[j + 2] / 2, a[j + 2], a[j + 2]);
+      ctx.fill();
+    }
+  }
+  function loop(ms) {
+    if (!document.hidden && ms - last > 33) { last = ms; draw(ms); }   // ~30 fps is plenty for a backdrop
+    requestAnimationFrame(loop);
+  }
+
+  size(); onScroll();
+  window.addEventListener('resize', function () { size(); onScroll(); if (reduce) draw(0); });
+  if (reduce) {
+    draw(0);   // one still frame; no motion
+    new MutationObserver(function () { draw(0); }).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  } else {
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') tx = e.clientX / W - 0.5; }, { passive: true });
+    requestAnimationFrame(loop);
+  }
+
+  /* ---------------- tilt: cards lean toward the pointer ---------------- */
+  if (reduce || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  document.querySelectorAll('.theme, .demo, .grant, .scope, .fig').forEach(function (el) {
+    el.classList.add('tilt');
+    el.addEventListener('pointermove', function (e) {
+      var rc = el.getBoundingClientRect();
+      var x = (e.clientX - rc.left) / rc.width, y = (e.clientY - rc.top) / rc.height;
+      var m = Math.min(7, 2600 / rc.width);   // wide rows lean less than small cards
+      el.style.transition = 'transform .12s ease-out';
+      el.style.transform = 'perspective(1000px) rotateX(' + ((0.5 - y) * m).toFixed(2) + 'deg) rotateY(' + ((x - 0.5) * m).toFixed(2) + 'deg)';
+      el.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+      el.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+      el.classList.add('hot');
+    });
+    el.addEventListener('pointerleave', function () {
+      el.style.transition = 'transform .55s cubic-bezier(.22, 1, .36, 1)';
+      el.style.transform = '';
+      el.classList.remove('hot');
+    });
+  });
 })();
 </script>
 
